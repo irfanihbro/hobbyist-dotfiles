@@ -38,6 +38,7 @@ kdeconnect
 kitty
 libnotify
 localsend-bin
+ladybird-bin
 mako
 mousepad
 mpv
@@ -67,6 +68,7 @@ qrca
 resvg
 timeshift
 thunar
+ttf-profont-nerd
 tree
 unzip
 vinz
